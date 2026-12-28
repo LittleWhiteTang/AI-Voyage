@@ -1,5 +1,7 @@
 # AI 环游（AI Voyage）
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MIT_%2B_NO_CLAUDE_(MITNC--1.0)-red.svg)](LICENSE)
+
 > **人歇 AI 游 · 领域无关的个性化自主探索引擎 + 3D 互动数字群岛图鉴**  
 > 零外部 Python 依赖 · 本地离线 Three.js 3D 园区 · 0-Token 本地粗排 · 70/20/10 防茧房算法 · 三档 Token 预算软熔断 · 一源多出工作流
 
@@ -129,4 +131,4 @@ AI-Voyage/
 
 ## License
 
-[MIT](LICENSE)
+本项目采用 **[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）：对所有非排除方完全开放标准 MIT 许可权限（自由使用、修改、商用、分发），同时保留对 Excluded Party 的全部权利及文本与数据挖掘（TDM）退出声明。详情请见 [LICENSE](LICENSE)。
