@@ -1,0 +1,47 @@
+{
+  "description": "可插拔脱敏概念词典：将本地文档或对话标题仅映射为公开中性的主题桶，绝不保存原始文本。你可以按自己的行业（如生物医药、硬件、金融、设计、游戏开发等）自由替换本文件。",
+  "concepts": [
+    {
+      "id": "frontier_automation",
+      "label": "前沿自动化与智能工作流",
+      "domain": "frontier",
+      "patterns": ["automation", "workflow", "orchestrat", "pipeline", "agent", "plugin", "自动化", "工作流"],
+      "search_terms": ["open source workflow automation", "extensible plugin framework"]
+    },
+    {
+      "id": "dev_productivity",
+      "label": "效率工具与命令行工坊",
+      "domain": "workshop",
+      "patterns": ["cli", "terminal", "productivity", "editor", "shortcut", "devtools", "效率", "命令行", "开发工具"],
+      "search_terms": ["developer productivity cli", "modern terminal tool"]
+    },
+    {
+      "id": "data_knowledge",
+      "label": "数据分析、可视化与知识管理",
+      "domain": "harbor",
+      "patterns": ["data", "analytics", "chart", "dashboard", "markdown", "note", "knowledge", "search", "数据", "可视化", "知识库"],
+      "search_terms": ["open source data visualization", "local-first knowledge management"]
+    },
+    {
+      "id": "systems_security",
+      "label": "系统架构、自托管与安全治理",
+      "domain": "citadel",
+      "patterns": ["architecture", "gateway", "security", "self-hosted", "docker", "monitor", "observability", "架构", "安全", "网关", "自托管"],
+      "search_terms": ["self-hosted api gateway", "open source observability"]
+    },
+    {
+      "id": "storytelling_presentation",
+      "label": "内容创作、图示与演示表达",
+      "domain": "workshop",
+      "patterns": ["diagram", "slide", "presentation", "story", "writing", "design", "ui", "3d", "演示", "图示", "写作", "设计"],
+      "search_terms": ["open source diagram presentation", "interactive web visualization"]
+    },
+    {
+      "id": "learning_sharing",
+      "label": "团队分享、Demo 演示与实战学习",
+      "domain": "frontier",
+      "patterns": ["demo", "workshop", "tutorial", "training", "course", "guide", "playground", "教程", "分享", "实战", "演示"],
+      "search_terms": ["interactive tutorial playground", "hands-on workshop template"]
+    }
+  ]
+}

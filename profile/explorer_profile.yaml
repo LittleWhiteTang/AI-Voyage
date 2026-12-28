@@ -1,0 +1,70 @@
+# AI 环游（AI Voyage）· 个人探索画像与算法总控配置 (explorer_profile.yaml)
+# 说明：本文件为公开通用默认配置。
+# 1. 可复制 profile/*.example.md 为 personal_bio.md / organization_profile.md 填入你自己的背景（已被 .gitignore 保护，不会误提交）；
+# 2. 运行 `python scripts/profile_engine.py build` 即可 0-Token 生成你的专属兴趣图谱。
+
+version: "1.0"
+
+owner:
+  role: "可自定义你的角色（如：软件工程师 / 产品经理 / 解决方案顾问 / 研究者 / 独立开发者）"
+  organization: "可自定义你的团队或个人工作室名称"
+  mission_style: "故事化叙事 + 真实实测 + 可复用实战卡片"
+
+# 1. 四源融合与隐私边界开关（默认全关闭本地扫描，需用户显式开启）
+sources:
+  enable_org_dossier: true
+  org_dossier_path: "profile/organization_profile.md"
+  enable_personal_bio: true
+  personal_bio_path: "profile/personal_bio.md"
+  # 若你在支持的 Agent 环境（如 Antigravity）中希望融合近期对话脱敏主题，可改为 true
+  enable_conversation_sync: false
+  conversation_max_items: 40
+  privacy_sanitize_only: true
+  # 显式授权的本地白名单目录（留空则不扫描工作区外目录；按需添加你的知识库路径）
+  authorized_folders: []
+
+# 2. 70 / 20 / 10 探索决策算法配比
+exploration_algorithm:
+  exploit_ratio: 0.70
+  adjacent_explore_ratio: 0.20
+  serendipity_ratio: 0.10
+  cooldown_days: 14
+  blindspot_window_days: 30
+
+# 3. 四大岛屿基线权重（对应 config/voyage_config.json 中的 domains[].id）
+domain_base_weights:
+  frontier: 1.20
+  workshop: 1.15
+  harbor: 1.10
+  citadel: 1.00
+
+# 4. 三档 Token 预算与 80% 软熔断护栏
+token_budgets:
+  default_night_tier: "eco"
+  default_day_tier: "eco"
+  soft_stop_ratio: 0.80
+  tiers:
+    eco:
+      label: "经济夜巡档（默认）"
+      max_tokens: 40000
+      max_web_searches: 4
+      max_readme_reads: 0
+      target_candidates: 4
+      auto_pre_deep_dive: false
+      description: "0-Token 本地粗排 + 4 次精准口碑核查，适合每晚/隔晚高频自动巡航"
+    standard:
+      label: "标准深度侦察档"
+      max_tokens: 100000
+      max_web_searches: 8
+      max_readme_reads: 3
+      target_candidates: 5
+      auto_pre_deep_dive: false
+      description: "交叉核查社区口碑并精读前 3 个仓库结构，适合每周精选或专题调研"
+    flagship:
+      label: "旗舰侦察 + 预深潜档"
+      max_tokens: 200000
+      max_web_searches: 10
+      max_readme_reads: 5
+      target_candidates: 5
+      auto_pre_deep_dive: true
+      description: "完成侦察后自动对排名 #1 开展隔离试跑或源码体检，提前产出核心档案初稿"

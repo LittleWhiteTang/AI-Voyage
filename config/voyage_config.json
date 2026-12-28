@@ -1,0 +1,73 @@
+{
+  "project_name": "AI 环游 (AI Voyage)",
+  "subtitle": "3D 互动探索群岛与个性化自主侦察引擎",
+  "persona": {
+    "name": "零号领航员 (Navigator Zero)",
+    "role": "驻扎在数字观察站的 AI 探索领航员"
+  },
+  "hub": {
+    "id": "hub",
+    "name": "领航灯塔母港",
+    "color": "#f59e0b"
+  },
+  "domains": [
+    {
+      "id": "frontier",
+      "name": "前沿技术群岛",
+      "color": "#0ea5e9",
+      "weight": 1.2,
+      "queries": [
+        "open source ai workflow tool stars:>500",
+        "automation framework developer stars:>500"
+      ],
+      "keywords": [
+        "ai", "workflow", "automation", "framework", "orchestration", "open-source", "tool", "plugin"
+      ]
+    },
+    {
+      "id": "workshop",
+      "name": "效率工坊小镇",
+      "color": "#8b5cf6",
+      "weight": 1.15,
+      "queries": [
+        "developer productivity cli open source stars:>400",
+        "terminal workspace automation stars:>300"
+      ],
+      "keywords": [
+        "cli", "productivity", "editor", "workspace", "coding", "terminal", "template", "snippet"
+      ]
+    },
+    {
+      "id": "harbor",
+      "name": "数据与知识港",
+      "color": "#10b981",
+      "weight": 1.1,
+      "queries": [
+        "data analytics visualization open source stars:>400",
+        "local-first knowledge base markdown search stars:>300"
+      ],
+      "keywords": [
+        "data", "analytics", "visualization", "dashboard", "knowledge", "markdown", "search", "sql"
+      ]
+    },
+    {
+      "id": "citadel",
+      "name": "系统与架构云城",
+      "color": "#2563eb",
+      "weight": 1.0,
+      "queries": [
+        "self-hosted gateway security observability stars:>400",
+        "cloud native architecture template stars:>300"
+      ],
+      "keywords": [
+        "gateway", "security", "cloud", "architecture", "docker", "observability", "self-hosted", "api"
+      ]
+    }
+  ],
+  "hn_queries": [
+    "Show HN open source",
+    "developer tool",
+    "local-first",
+    "self-hosted"
+  ]
+}

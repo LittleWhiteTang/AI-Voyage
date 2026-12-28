@@ -1,0 +1,21 @@
+# Privacy Shield: never commit personal bio, private organization docs, or live interest graphs
+profile/personal_bio.md
+profile/organization_profile.md
+profile/interest_graph.json
+
+# Runtime artifacts, caches & isolated sandbox runs
+data/feedback.json
+data/scouts/raw_*.json
+data/missions/latest_mission_plan.json
+data/missions/latest_mission_plan.md
+sandbox/*
+!sandbox/.gitkeep
+expeditions/*
+!expeditions/.gitkeep
+
+# Python / OS noise
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
